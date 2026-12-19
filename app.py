@@ -14,7 +14,7 @@ difficulty = st.selectbox("Difficulty", ["Beginner", "Intermediate", "Advanced"]
 
 model = st.selectbox("Model", ["openai/gpt-oss-120b", "openai/gpt-oss-20b"])
 
-temperature = st.slider("Temperature", 1, 10, 5)
+num = st.slider("Number of Questions", 1, 10, 5)
 
 key = st.secrets["GROQ_API_KEY"].strip()
 
