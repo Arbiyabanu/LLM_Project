@@ -5,6 +5,23 @@ from groq import Groq
 st.set_page_config(page_title="myapp_llm", layout="centered")
 
 st.title("AI interview Assistant")
+st.sidebar.title("Menu")
+
+page = st.sidebar.radio("Select", ["Page Info", "Profile"])
+
+if page == "Page Info":
+    st.sidebar.write("AI Interview Assistant")
+    st.sidebar.write("Generates interview questions and answers based on job role and difficulty.")
+
+else:
+    st.sidebar.write("Name: Arbiya Banu")
+    st.sidebar.write("USN: 1SV24AI005")
+    st.sidebar.write("Branch: AI & ML")
+    st.sidebar.write("Semester: 5th")
+    st.sidebar.write("SGPA:")
+    st.sidebar.write("1st: 8.57 | 2nd: 7.90")
+    st.sidebar.write("3rd: 8.67 | 4th: 8.79")
+    
 st.caption("Launched by Arbiya")
 st.caption("This application generates questions and answer for interview")
 
