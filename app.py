@@ -10,17 +10,62 @@ st.sidebar.title("Menu")
 page = st.sidebar.radio("Select", ["Page Info", "Profile"])
 
 if page == "Page Info":
-    st.sidebar.write("AI Interview Assistant")
-    st.sidebar.write("Generates interview questions and answers based on job role and difficulty.")
+    st.sidebar.subheader("About Project")
+    st.sidebar.write("""
+    **AI Interview Assistant**
+
+    This application helps students prepare for technical interviews.
+
+    **Features:**
+    - Select different job roles.
+    - Choose difficulty level.
+    - Select AI model.
+    - Generate 1 to 10 interview questions.
+    - Get questions with answers.
+
+    **Technology Used:**
+    - Python
+    - Streamlit
+    - Groq API
+    - LLM
+
+    **Objective:**
+    To make interview preparation easy
+    and improve technical knowledge.
+    """)
 
 else:
-    st.sidebar.write("Name: Arbiya Banu")
-    st.sidebar.write("USN: 1SV24AI005")
-    st.sidebar.write("Branch: AI & ML")
-    st.sidebar.write("Semester: 5th")
-    st.sidebar.write("SGPA:")
-    st.sidebar.write("1st: 8.57 | 2nd: 7.90")
-    st.sidebar.write("3rd: 8.67 | 4th: 8.79")
+    st.sidebar.subheader("My Profile")
+    st.sidebar.write("""
+    **Name:** Arbiya Banu
+
+    **USN:** 1SV24AI005
+
+    **Branch:** AI & ML
+
+    **Semester:** 5th Semester
+
+    **College:** Shridevi Institute of Engineering and Technology
+
+    **Academic Details:**
+    - 1st Sem: 8.57
+    - 2nd Sem: 7.90
+    - 3rd Sem: 8.67
+    - 4th Sem: 8.79
+
+    **Skills:**
+    - Python
+    - C Programming
+    - Machine Learning
+    - Data Structures
+
+    **Interests:**
+    - Reading books
+    - Travelling
+
+    **Career Goal:**
+    To become an AI Engineer.
+    """)
     
 st.caption("Launched by Arbiya")
 st.caption("This application generates questions and answer for interview")
